@@ -11,9 +11,6 @@ const PI = Math.PI;
 const TAO = PI * 2;
 const LOOP = 4;
 
-/*--------------------
-Raf
---------------------*/
 class Raf {
   constructor() {
     this.raf();
